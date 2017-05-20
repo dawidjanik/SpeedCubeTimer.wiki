@@ -1,10 +1,9 @@
-Meet the Developers!
+### Meet the Developers!
 
 
-Dawid Janik
+# Dawid Janik
+
+>![](http://i65.tinypic.com/zjy16t.jpg)
 
 
-
-
-
-Janik Maniak
+# Jakub Maniak
