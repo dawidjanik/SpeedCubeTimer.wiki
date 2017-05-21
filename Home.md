@@ -11,7 +11,3 @@ The user is able to display information from the World Cube Association's offici
 
 
 ***
-
-***
-
-***
