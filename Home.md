@@ -6,4 +6,4 @@ The Speed Cube Timer is a stopwatch for Rubiks Cube enthusiasts.  It is able to 
 
 An algorithm is implemented to display the sequences of movements needed for the next scramble.
 
-The user is able to display information from the World Cube Association's official website about current world records and  statistics. All functionalities are implemented for Rubik's Cube sizes 2x2x2, 3x3x3 and 4x4x4.
+The user is able to display information from the World Cube Association's official website about current world records and  various statistics gathered through years from many of past events. All functionalities are implemented for three variants of Rubik's Cube puzzle: 2x2x2, 3x3x3 and 4x4x4.
