@@ -7,3 +7,5 @@
 
 
 # Jakub Maniak
+
+>![](https://e-uczelnia.uek.krakow.pl/pluginfile.php/71536/user/icon/lambda/f1?rev=2343915)
