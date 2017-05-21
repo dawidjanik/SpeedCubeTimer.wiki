@@ -1,13 +1,9 @@
-# 
-***
-Welcome to the SpeedCubeTimer Repo Wiki Page! 
-***
+
+## Welcome to the SpeedCubeTimer Repo Wiki Page! 
+
 
 The Speed Cube Timer is a stopwatch for Rubiks Cube enthusiasts.  It is able to calculate and display average time of current session, display current session's the best time and save the best time for all sessions combined in local storage.
 
 An algorithm is implemented to display the sequences of movements needed for the next scramble.
 
 The user is able to display information from the World Cube Association's official website about current world records and  statistics. All functionalities are implemented for Rubik's Cube sizes 2x2x2, 3x3x3 and 4x4x4.
-
-
-***
