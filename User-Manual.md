@@ -13,3 +13,7 @@ Local records is place where are displayed best times ever achievied for each ca
 # Global records
 
 This page uses the information stored by https://www.worldcubeassociation.org/results/events.php and allows user to scroll through history of records gathered at official competitions all around the globe. It is possible to choose from various categories of puzzles, events and competitors.
+
+# Social feed
+
+Here are displayed news from World Cube Association's facebook fanpage like hiring new delegates and upcoming events.
