@@ -1,1 +1,3 @@
-needs desc 
+# Main page
+
+After opening application first displayed screen is designed in very minimalistic way, there is only Rubik's Cube image and button "start new session" witch causes user to choose one of three available categories of puzzles. After picking one of them user is redirected to the most important page, which contains button to generate new scramble, place where scramble is displayed, two buttons, one for starting and second for stoping timer.  
